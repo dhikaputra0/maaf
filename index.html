@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maafin Aku Ya? ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Background Elements -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Section 1: Landing Page -->
+    <section id="landing-section" class="active-section">
+        <div class="glass-container">
+            <h1 class="title">sayangkuuuu ❤️</h1>
+            <p class="subtitle">Aku tau aku salah, aku minta maaf banget yaaa sama kamu. Ayo kita main game dulu sayang, aku harap kamu sukaaa game ini!</p>
+            <button class="btn-primary" onclick="startGame1()">Gasskan</button>
+        </div>
+    </section>
+
+    <!-- Section 2: Memory Game -->
+    <section id="game1-section" class="hidden-section">
+        <div class="glass-container game-container">
+            <h2>Misi 1: coba kamu lesein ini buat lanjut</h2>
+            <p class="instruction">Cari pasangan kartu yang cocok, isinya ada deh, cuma agak susah karna dibalik balik wkwkw.</p>
+            <div class="memory-grid" id="memoryGrid">
+                <!-- Cards will be injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Catch The Heart -->
+    <section id="game2-section" class="hidden-section">
+        <div class="glass-container game-container">
+            <h2>Misi 2: awas hatinya jatohh</h2>
+            <p class="instruction">kamu harus tangkap 10 lop lop buat lanjut beb.</p>
+            <p class="score-board">Skor: <span id="score">0</span></p>
+            <canvas id="heartCanvas"></canvas>
+        </div>
+    </section>
+
+    <!-- Section 4: Final Apology -->
+    <section id="final-section" class="hidden-section">
+        <div class="glass-container">
+            <h1 class="title">Maafin aku yaa sayangkuuu 🥺</h1>
+            <p class="subtitle">Aku minta maaf sekali karna aku ngebosenin dan gabisa bujuk bujuk, tapi aku bakal coba terus biar kamu tetep mau sama akuu, aku inta maaf banyak banyak yaa sayangkuuu, aku cinta sekali sama kamu, aku sayang kali sama kamu.Aku harap kamu bisa selalu sama aku. lop yu so much sayangkuuu </p>
+            <div class="button-group">
+                <button class="btn-success" onclick="acceptApology()">Iya, Aku Maafin ❤️</button>
+                <button class="btn-danger" id="noBtn" onmouseover="moveNoBtn()" onclick="moveNoBtn()">Enggak 😠</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Success -->
+    <section id="success-section" class="hidden-section">
+        <div class="glass-container">
+            <h1 class="title">YEAYYY! makasai banyak yaa sayang uda mau maafin akuuu 🎉❤️</h1>
+            <p class="subtitle">Aku sangat seneng karna kamu mau maaafin aku, ayo kita mabar n go go mythic immo, dan nanti  pas ketemu aku kasi hadiah buat kamuuuu, lop you sayangkuuu</p>
+            <div class="sticker-container">
+                <!-- Cute sticker placeholder -->
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdtY2J5eG53ZnZ6cW53ZnZ6cW53ZnZ6cW53ZnZ6cW53ZnZ6cW53ZnZ6L2dpZg/26FLdmIp6wJr91JAI/giphy.gif" alt="Happy Cat" class="cute-gif">
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
